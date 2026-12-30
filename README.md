@@ -1,71 +1,33 @@
-# Alx_Graduation_Project
-## Overview
+# Free Books Platform — ALX Graduation Project
 
-This is a simple mobile or web application built with React.js that allows users to browse and view descriptions of free books available through a public API. The app aims to provide an easy-to-use interface for discovering and exploring free reading materials.
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+A React web app for discovering free books through the Open Library API — browse, search and view book details and covers.
 
 ## Features
 
-* **Book Listing Page:** Displays a list of free books with titles, authors, and cover images (if available from the API).
-* **Book Description Page:** Shows detailed information about a selected book, including:
-    * Title
-    * Author(s)
-    * Description/Summary
-    * Cover image (if available)
-    * Link to read or download book (if provided by the API).
-* **Search Functionality (Optional):** Allows users to search for books by title or author.
-* **Simple User Interface:** Designed with a clean and intuitive interface for easy navigation.
+- Book listing with titles, authors and cover images
+- Book detail view: description, cover, read/download links
+- Search by title or author via the Open Library API
+- Vite + Tailwind CSS front end in `free-books-platform/`
 
-## Technologies Used
+## Tech Stack
 
-* **Frontend:** React.js
-* **API:** [Search for Books by Title or Author:
+- React · JavaScript · Vite
+- Tailwind CSS · Open Library API
 
-Endpoint: https://openlibrary.org/search.json?title=harry+potter (for title)
-Endpoint: https://openlibrary.org/search.json?author=tolkien (for author)
-Returns a list of books matching the search query.
-Fetch Book Details by ISBN:
+## Getting Started
 
-Endpoint: https://openlibrary.org/api/books?bibkeys=ISBN:0451526538&format=json&jscmd=data
-Returns detailed information about the book with the specified ISBN.
-Fetch Book Covers:
+```bash
+cd free-books-platform
+npm install
+npm run dev
+```
 
-Use the cover parameter in the book data to display the cover image.
-Example URL for cover images: https://covers.openlibrary.org/b/id/OLID-L.jpg (replace OLID-L with the cover ID).]
-* **Styling:** [ Tailwind CSS]
-* **Routing:** React Router DOM
+## Status
 
-## Setup and Installation
+ALX graduation project (2025).
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [your-repository-url]
-    cd free-books-app
-    ```
+---
 
-2.  **Install dependencies:**
-    ```bash
-    npm install  # or yarn install
-    ```
-
-3.  **Start the development server:**
-    ```bash
-    npm start  # or yarn start
-    ```
-
-    This will typically start the app at `http://localhost:3000`.
-
-## Project Structure
-free-books-app/
-├── public/
-├── src/
-│   ├── components/
-│   │   ├── BookList.js
-│   │   ├── BookDetails.js
-│   │   └── Search.js (Optional)
-│   ├── App.js
-│   ├── index.js
-│   ├── ... other files
-├── .gitignore
-├── package.json
-├── README.md
-└── ... other configuration files
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
