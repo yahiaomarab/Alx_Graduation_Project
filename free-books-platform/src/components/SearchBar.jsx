@@ -1,22 +1,23 @@
 function SearchBar({ query, setQuery, onSearch }) {
-    return (
-      <div className="mb-4 flex">
-        <input
-          type="text"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          className="flex-grow p-2 border border-gray-300 rounded-l"
-          placeholder="Search books by title..."
-        />
-        <button
-          onClick={onSearch}
-          className="bg-blue-500 text-white px-4 py-2 rounded-r hover:bg-blue-600"
-        >
-          Search
-        </button>
-      </div>
-    );
-  }
-  
-  export default SearchBar;
-  
+  return (
+    <div className="mx-auto mb-6 flex max-w-2xl overflow-hidden rounded-full bg-white shadow-md ring-1 ring-stone-200 focus-within:ring-2 focus-within:ring-amber-500">
+      <input
+        type="text"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        onKeyDown={(e) => e.key === "Enter" && onSearch()}
+        className="flex-grow px-5 py-3 text-stone-900 outline-none"
+        placeholder="Search books by title..."
+        aria-label="Search books by title"
+      />
+      <button
+        onClick={onSearch}
+        className="bg-amber-600 px-6 py-3 font-semibold text-white transition hover:bg-amber-700"
+      >
+        Search
+      </button>
+    </div>
+  );
+}
+
+export default SearchBar;

@@ -28,8 +28,11 @@ function Home() {
   return (
     <div>
       <SearchBar query={query} setQuery={setQuery} onSearch={fetchBooks} />
-      {loading && <p>Loading...</p>}
-      {error && <p className="text-red-500">{error}</p>}
+      {loading && <p className="py-10 text-center font-medium text-amber-700">Loading books…</p>}
+      {error && <p className="mx-auto mb-4 max-w-2xl rounded-lg bg-red-50 px-4 py-3 text-center text-red-600 ring-1 ring-red-200">{error}</p>}
+      {!loading && books.length > 0 && (
+        <p className="mb-4 text-sm text-stone-500">Showing {books.length} results</p>
+      )}
       <BookList books={books} />
     </div>
   );

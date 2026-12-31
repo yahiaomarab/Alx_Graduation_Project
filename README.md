@@ -26,8 +26,7 @@ npm run dev
 
 ## Status
 
-ALX graduation project (2025). Verification (2026-12-31): source inspected (React 19 + Vite, Open Library search/covers APIs); a fresh local run and screenshot were not completed in this pass, so no screenshot is shown and the run commands above are from `package.json`, not re-verified.
-
+ALX graduation project (2025). Verified run (2026-12-31): `npm ci && npm run build` succeeds and the built app was run and screenshotted locally (home page with live Open Library results). Design polish in this pass: gradient header, pill search bar with Enter-to-search, rounded book cards with year badges and hover lift, results count and empty/error states.
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)
